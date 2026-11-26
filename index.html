@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Restoran X</title>
+
+  <style>
+    /* * {
+      box-sizing: border-box;
+    } */
+
+    body {
+      /* margin: 0; */
+      /* font-family: Arial, sans-serif; */
+      /* line-height: 1.6; */
+      /* color: #333; */
+      /* background: #fffaf3; */
+    }
+
+    .header-section {
+      padding: 16px;
+      text-align: center;
+      color: white;
+      background: #8b3a2b;
+    }
+
+    .logo {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border: 3px solid white;
+      border-radius: 50%;
+    }
+
+    .section {
+      margin-bottom: 32px;
+      padding: 24px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #8b3a2b;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #e2d5c8;
+      text-align: left;
+    }
+
+    th {
+      color: white;
+      background: #8b3a2b;
+    }
+
+    tbody tr:hover {
+      background: #fff0df;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin-top: 5px;
+      padding: 11px;
+      border: 1px solid #cbb9a8;
+      border-radius: 6px;
+      font: inherit;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #d78b54;
+      border-color: transparent;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    button {
+      /* justify-self: start; */
+      padding: 11px 20px;
+      color: white;
+      background: #006600;
+      border: 0;
+      border-radius: 6px;
+      /* font: inherit; */
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #009900;
+    }
+
+    footer {
+      padding: 18px;
+      color: white;
+      text-align: center;
+      background: #543027;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header-section">
+    <img
+      class="logo"
+      src="./logo.svg"
+      alt="Logo Restoran X"
+    >
+    <h1>Restoran X</h1>
+    <p>Sajian hangat, rasa yang dekat.</p>
+  </div>
+
+  <div class="section">
+    <h2>Makanan Utama</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Menu</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Nasi Ayam Bakar</td>
+          <td>Rp32.000</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Mie Goreng Kampung</td>
+          <td>Rp26.000</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Nasi Sayur Lodeh</td>
+          <td>Rp24.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Minuman</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Menu</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Es Teh Melati</td>
+          <td>Rp8.000</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Wedang Jahe</td>
+          <td>Rp12.000</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Jus Alpukat</td>
+          <td>Rp18.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Dessert</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Menu</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Pisang Goreng Madu</td>
+          <td>Rp16.000</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Puding Karamel</td>
+          <td>Rp14.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Form Pemesanan</h2>
+    <form action="#" method="post">
+      <div>
+        <p>Nama pelanggan</p>
+        <input type="text" id="user-name" name="user-name" required>
+      </div>
+
+      <div>
+        <p>Email</p>
+        <input type="email" id="user-email" name="user-email" required>
+      </div>
+
+      <div>
+        <label for="user-note">Catatan pesanan</label>
+        <textarea
+          id="user-note"
+          name="user-note"
+          placeholder="Catatan pesanan"
+        ></textarea>
+      </div>
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Restoran X</p>
+  </footer>
+</body>
+</html>
